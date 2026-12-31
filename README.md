@@ -21,4 +21,11 @@
 
 这个仓库不是厂商固件下载站。**TXW818 完整应用、BootROM、原厂 BIN、旧私用 OTA 包、签名或配网资料不在仓库**；公开的绿板 C 模块还需要有权使用的板级 SDK 和适配层，不能单独刷进绿板。如果当前原机没有可用热点或没有对应的合法首刷镜像，不要拿 C3 固件代替。
 
-[MIT 许可证](LICENSE)与[第三方版权说明](THIRD_PARTY_NOTICES.md)。第三方工具与模型不随本仓重新分发。
+[MITNC-1.1 许可证](LICENSE)（仅限自有原创部分；[许可范围](LICENSING.md)，上游 MIT 不变）与[第三方版权说明](THIRD_PARTY_NOTICES.md)。第三方工具与模型不随本仓重新分发。
+
+
+## MITNC-1.1 许可说明
+
+本项目自有原创部分及修改采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)。
+第三方部分保留原许可；此前版本的许可不追溯变更。详见 [许可范围](LICENSING.md)。
+这是源码可用许可，不是 OSI 开源许可。
